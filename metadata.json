@@ -1,0 +1,6 @@
+{
+  "name": "AeroWise AI",
+  "description": "Intelligent Urban Air Quality and Sustainable Living Assistant helping families understand air pollution, reduce exposure, and make sustainable lifestyle decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
