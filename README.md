@@ -57,7 +57,7 @@ AI-Powered Explanations
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AeroWise-AI.git
+git clone https://github.com/vaish-labs/AeroWise-AI.git
 ```
 
 **2. Navigate to the project**
